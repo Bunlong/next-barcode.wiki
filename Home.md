@@ -1,4 +1,4 @@
-## Barcodes Format
+## Barcodes Type
 
 * [CODE128](CODE128)
 * [EAN / UPC](EAN)

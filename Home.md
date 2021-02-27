@@ -1,3 +1,5 @@
+Welcome to the `react-barcodes` wiki. You find links to all pages in the sidebar or in the list below.
+
 ## Barcodes Type
 
 * [CODE128](CODE128)
